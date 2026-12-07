@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;overflow:hidden}
+body{font-family:"BIZ UDPGothic","BIZ UDGothic","Yu Gothic",sans-serif;background:#FFF7EE;color:#2B2B33;position:relative}
+.blob1{position:absolute;width:520px;height:520px;border-radius:50%;background:#FFE3C7;right:-120px;top:-140px}
+.blob2{position:absolute;width:300px;height:300px;border-radius:50%;background:#E3F1EC;left:-90px;bottom:-120px}
+.left{position:absolute;left:64px;top:56px;width:520px}
+.pill{display:inline-block;background:#2B2B33;color:#fff;font-weight:700;font-size:20px;padding:6px 16px;border-radius:999px;letter-spacing:.05em}
+.tag{display:inline-block;margin-left:10px;font-size:20px;font-weight:700;color:#5FA88E;border:2px solid #5FA88E;padding:4px 14px;border-radius:999px}
+.catch{font-size:54px;font-weight:700;line-height:1.28;margin-top:22px;letter-spacing:.01em}
+.catch em{font-style:normal;color:#E8702A}
+.name{font-size:26px;font-weight:700;margin-top:18px;color:#5A5A66}
+.menu{margin-top:30px;background:#fff;border-radius:20px;padding:18px 22px;box-shadow:0 6px 20px rgba(80,50,20,.08)}
+.menu h3{font-size:18px;color:#8A8A96;font-weight:700;margin-bottom:10px;letter-spacing:.08em}
+.row{display:flex;align-items:center;gap:14px;font-size:24px;font-weight:700;padding:7px 0}
+.num{width:38px;height:38px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.n1{background:#5FA88E}.n2{background:#4E86C8}.n3{background:#E8702A}
+.row small{font-size:17px;color:#8A8A96;font-weight:400;margin-left:4px}
+.foot{position:absolute;left:64px;bottom:30px;font-size:17px;color:#8A8A96}
+.phone{position:absolute;right:64px;top:50px;width:470px;height:575px;background:#fff;border-radius:34px;box-shadow:0 14px 40px rgba(80,50,20,.16);padding:26px 24px}
+.bar{font-size:16px;color:#8A8A96;text-align:center;padding-bottom:10px;border-bottom:1px solid #EEE;margin-bottom:12px;font-weight:700}
+.msg{max-width:84%;font-size:20px;line-height:1.5;padding:12px 16px;border-radius:18px;margin-bottom:14px}
+.me{margin-left:auto;width:fit-content;background:#4E86C8;color:#fff;border-bottom-right-radius:6px}
+.ai{background:#F3F1EE;border-bottom-left-radius:6px}
+.chips{display:flex;gap:8px;margin:10px 0 8px}
+.chip{font-size:16px;padding:5px 12px;border-radius:999px;border:2px solid #D9D4CC;color:#6A6A76;font-weight:700;background:#fff}
+.chip.on{border-color:#E8702A;color:#E8702A}
+.say{background:#fff;border-radius:12px;padding:10px 12px;font-size:19px;border-left:5px solid #E8702A}
+.stamp{position:absolute;right:28px;bottom:22px;transform:rotate(-5deg);background:#E8702A;color:#fff;font-weight:700;font-size:38px;padding:10px 24px;border-radius:20px;box-shadow:0 8px 22px rgba(232,112,42,.4);letter-spacing:.02em}
+.stamp::after{content:"";position:absolute;inset:6px;border:2px dashed rgba(255,255,255,.7);border-radius:14px}
+</style></head><body>
+<div class="blob1"></div><div class="blob2"></div>
+
+<div class="left">
+  <span class="pill">v2.0</span><span class="tag">心のトレーニング</span>
+  <div class="catch">「<em>言えた</em>」を、<br>1つずつ増やす練習。</div>
+  <div class="name">SST anxiety support × AI</div>
+  <div class="menu">
+    <h3>きょうの練習メニュー</h3>
+    <div class="row"><span class="num n1">1</span>聞いてもらう<small>気持ちを受け止める</small></div>
+    <div class="row"><span class="num n2">2</span>整理する<small>事実と考えを分ける</small></div>
+    <div class="row"><span class="num n3">3</span>言ってみる<small>相手役と練習する</small></div>
+  </div>
+</div>
+<div class="foot">治療ではなく練習相手です ／ Claude・ChatGPT で使えます</div>
+
+<div class="phone">
+  <div class="bar">SST anxiety support</div>
+  <div class="msg me">飲み会、毎回断りたい。<br>何て言えばいい？</div>
+  <div class="msg ai">言い方を3つ出すね。<br>言いやすいのはどれ？
+    <div class="chips"><span class="chip on">やわらかい</span><span class="chip">ふつう</span><span class="chip">はっきり</span></div>
+    <div class="say">誘ってくださって<br>ありがとうございます。<br>今回はやめておきます</div>
+  </div>
+  <div class="msg me">今日、言えた！</div>
+  <div class="stamp">いえったー！</div>
+</div>
+</body></html>

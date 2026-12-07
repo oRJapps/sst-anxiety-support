@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;overflow:hidden}
+body{font-family:"BIZ UDPGothic","BIZ UDGothic","Yu Gothic",sans-serif;background:#FFF7EE;color:#2B2B33;position:relative;padding:46px 44px}
+.blob{position:absolute;width:420px;height:420px;border-radius:50%;background:#FFE3C7;right:-140px;top:-200px;z-index:0}
+.wrap{position:relative;z-index:1}
+.head{display:flex;align-items:center;gap:12px}
+.pill{background:#2B2B33;color:#fff;font-weight:700;font-size:18px;padding:5px 14px;border-radius:999px}
+.tag{font-size:18px;font-weight:700;color:#5FA88E;border:2px solid #5FA88E;padding:3px 12px;border-radius:999px}
+h1{font-size:46px;font-weight:700;margin-top:12px}
+h1 em{font-style:normal;color:#E8702A}
+.entry{margin-top:20px;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:12px 18px;box-shadow:0 4px 14px rgba(80,50,20,.07)}
+.entry b{font-size:19px;color:#8A8A96;margin-right:4px}
+.door{font-size:22px;font-weight:700;padding:5px 14px;border-radius:10px;background:#F3F1EE}
+.arrow{color:#C9C2B8;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:20px}
+.card{background:#fff;border-radius:14px;padding:16px 16px;box-shadow:0 4px 14px rgba(80,50,20,.07);border-top:6px solid}
+.card h3{font-size:20px;font-weight:700;margin-bottom:10px}
+.card li{list-style:none;font-size:17.5px;line-height:1.35;padding:6px 0;white-space:nowrap;display:flex;gap:6px}
+.card li i{font-style:normal;font-weight:700;color:#8A8A96;min-width:20px;text-align:right}
+.c1{border-color:#5FA88E}.c2{border-color:#4E86C8}.c3{border-color:#B07CC6}.c4{border-color:#E8702A}.c5{border-color:#D9A93A}
+.new{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.nb{background:#fff;border-radius:14px;padding:14px 18px;border:2px solid #E8702A;display:flex;align-items:center;gap:12px}
+.nb .badge{background:#E8702A;color:#fff;font-weight:700;font-size:16px;padding:3px 9px;border-radius:6px;flex:none}
+.nb strong{font-size:23px}
+.nb span{font-size:17px;color:#5A5A66;display:block;margin-top:2px}
+.foot{display:flex;justify-content:space-between;margin-top:18px;font-size:17px;color:#8A8A96}
+</style></head><body>
+<div class="blob"></div>
+<div class="wrap">
+  <div class="head"><span class="pill">v2.0</span><span class="tag">心のトレーニング</span></div>
+  <h1>SST anxiety supportで<em>できること</em></h1>
+
+  <div class="entry"><b>はじめに選ぶ</b>
+    <span class="door">① 聞いてほしい</span><span class="arrow">／</span>
+    <span class="door">② 整理したい</span><span class="arrow">／</span>
+    <span class="door">③ 練習したい</span>
+    <span style="margin-left:auto;font-size:17px;color:#8A8A96">あなたの言葉から始めます</span>
+  </div>
+
+  <div class="grid">
+    <div class="card c1"><h3>人との関わり</h3><ul>
+      <li><i>1</i>場面の通訳</li><li><i>2</i>SSTの場面練習</li><li><i>3</i>アサーション</li><li><i>4</i>助けの求め方</li></ul></div>
+    <div class="card c2"><h3>考えとの付き合い方</h3><ul>
+      <li><i>5</i>考えのくせチェック</li><li><i>6</i>行動実験</li><li><i>7</i>考えから距離をとる</li><li><i>8</i>心配タイム</li></ul></div>
+    <div class="card c3"><h3>気持ちと体</h3><ul>
+      <li><i>9</i>今すぐの対処</li><li><i>10</i>マインドフルネス</li><li><i>11</i>責める声への返事</li><li><i>12</i>眠れない夜</li></ul></div>
+    <div class="card c4"><h3>行動を変える</h3><ul>
+      <li><i>13</i>行動活性化</li><li><i>14</i>少しずつ慣れる</li><li><i>15</i>問題解決</li><li><i>16</i>迷っているとき</li><li><i>17</i>できたこと探し</li></ul></div>
+    <div class="card c5"><h3>つなぐ・続ける</h3><ul>
+      <li><i>18</i>伝えるメモ作り</li><li><i>19</i>続ける工夫</li><li style="margin-top:10px;color:#5A5A66;white-space:normal"><i>＋</i>例にない悩みは<br>たずねてから追加</li></ul></div>
+  </div>
+
+  <div class="new">
+    <div class="nb"><span class="badge">NEW</span><div><strong>いえったー</strong><span>断る・頼む・謝るなど15場面の言い方集。3段階から選べる</span></div></div>
+    <div class="nb"><span class="badge">NEW</span><div><strong>詳しい手順</strong><span>19の練習すべてに、始める合図・見本・つまずいたとき</span></div></div>
+  </div>
+
+  <div class="foot"><span>治療ではなく練習相手です。つらいときは相談窓口へ</span><span>Claude・ChatGPT・スマホで使えます</span></div>
+</div>
+</body></html>
